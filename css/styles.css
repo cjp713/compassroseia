@@ -1,0 +1,361 @@
+/* Compass Rose International Advisory
+   Cream is the logo file's own background (#FCF5E8) so the header lockup sits flush.
+   Navy and gold are the brand values from the mark. */
+
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/source-serif-4-500.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Source Sans 3";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/source-sans-3-400.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Source Sans 3";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/source-sans-3-600.woff2") format("woff2");
+}
+
+:root {
+  --navy: #0f1b33;
+  --gold: #d4a63a;
+  --cream: #fcf5e8;
+  --ink: #0f1b33;
+  --muted: #3e4c63;
+  --cream-soft: #e7dcc8;
+  --serif: "Source Serif 4", "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+  --sans: "Source Sans 3", "Segoe UI", Helvetica, Arial, sans-serif;
+  --wrap: 72rem;
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  font-weight: 400;
+  line-height: 1.6;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+img {
+  border: 0;
+}
+
+p {
+  margin: 0;
+}
+
+h1,
+h2 {
+  font-family: var(--serif);
+  font-weight: 500;
+}
+
+::selection {
+  background: var(--navy);
+  color: var(--cream);
+}
+
+:focus {
+  outline: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--navy);
+  outline-offset: 3px;
+}
+
+.intro :focus-visible,
+.site-footer :focus-visible {
+  outline-color: var(--gold);
+}
+
+.skip {
+  position: absolute;
+  left: 1rem;
+  top: 0;
+  transform: translateY(-150%);
+  z-index: 50;
+  background: var(--cream);
+  color: var(--navy);
+  padding: 0.55rem 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.skip:focus {
+  transform: none;
+  top: 0.7rem;
+}
+
+.wrap {
+  width: min(var(--wrap), calc(100% - 2.5rem));
+  margin-inline: auto;
+}
+
+main:focus {
+  outline: none;
+}
+
+.site-header {
+  background: var(--cream);
+  border-top: 3px solid var(--gold);
+  border-bottom: 1px solid rgba(15, 27, 51, 0.12);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  min-height: 4.5rem;
+  padding-block: 0.55rem;
+}
+
+.logo {
+  display: block;
+  line-height: 0;
+}
+
+.logo img {
+  display: block;
+  height: 3.25rem;
+  width: auto;
+}
+
+.intro {
+  background: var(--navy);
+  color: var(--cream);
+  padding: 1.95rem 0 2.15rem;
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--gold);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+}
+
+.intro h1 {
+  margin: 0.7rem 0 0;
+  max-width: 14em;
+  color: var(--cream);
+  font-size: clamp(1.85rem, 4.2vw, 3.35rem);
+  line-height: 1.08;
+  letter-spacing: -0.022em;
+}
+
+.lede {
+  max-width: 40rem;
+  margin: 1.15rem 0 0;
+  color: var(--cream-soft);
+  font-size: 1.125rem;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+
+.home-link {
+  color: var(--cream);
+  font-weight: 600;
+  text-underline-offset: 0.18em;
+}
+
+.founder {
+  padding: 2.15rem 0 2.4rem;
+}
+
+.founder h2 {
+  margin: 0;
+  font-size: clamp(1.85rem, 3vw, 2.45rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.role {
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.founder-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.35rem;
+}
+
+.founder-photo {
+  display: block;
+  width: 220px;
+  height: auto;
+  border-radius: 2px;
+}
+
+.bio {
+  max-width: 40rem;
+  margin-top: 0.85rem;
+  text-wrap: pretty;
+}
+
+.site-footer {
+  background: var(--navy);
+  color: var(--cream);
+  border-top: 1px solid rgba(252, 245, 232, 0.2);
+}
+
+.site-footer p {
+  padding-block: 0.95rem 1.1rem;
+  font-size: 0.875rem;
+}
+
+.site-footer .footer-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-block: 0.95rem 1.1rem;
+}
+
+.site-footer .footer-inner p {
+  padding-block: 0;
+}
+
+.site-footer .footer-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 1.25rem;
+}
+
+.site-footer .footer-email {
+  color: var(--cream-soft);
+  font-weight: 400;
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+.site-footer .footer-email:hover {
+  color: var(--cream);
+}
+
+@media (min-width: 760px) {
+  .site-footer .footer-inner {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: baseline;
+  }
+
+  .site-footer .footer-contact {
+    display: block;
+  }
+
+  .site-footer .footer-contact::before {
+    content: "\00a0\00b7\00a0";
+    margin-inline: 0;
+  }
+}
+
+@media (max-width: 759px) {
+  .founder h2,
+  .role {
+    text-align: center;
+  }
+
+  .founder-text {
+    width: 100%;
+  }
+
+  .logo img {
+    height: 3.75rem;
+  }
+}
+
+@media (min-width: 760px) {
+  .wrap {
+    width: min(var(--wrap), calc(100% - 4rem));
+  }
+
+  .header-inner {
+    min-height: 5.25rem;
+    padding-block: 0.45rem;
+  }
+
+  .logo img {
+    height: 4.35rem;
+  }
+
+  .intro {
+    padding: 2.45rem 0 2.65rem;
+  }
+
+  .lede {
+    margin-top: 1.3rem;
+  }
+
+  .founder {
+    padding: 2.5rem 0 2.75rem;
+  }
+
+  .founder-inner {
+    flex-direction: row;
+    align-items: center;
+    gap: 2.5rem;
+  }
+
+  .founder-photo {
+    width: 16rem;
+    flex: none;
+  }
+}
+
+@media (max-width: 380px) {
+  .intro h1 {
+    font-size: 1.65rem;
+  }
+}
+
+@media print {
+  .skip {
+    display: none !important;
+  }
+
+  .intro,
+  .site-footer {
+    background: #fff;
+    color: #000;
+  }
+
+  .eyebrow,
+  .lede,
+  .intro h1 {
+    color: #000;
+  }
+}
+
+/* Very narrow phones (320px): let the wider logo shrink instead of overflowing. */
+@media (max-width: 340px) {
+  .logo img {
+    width: calc(100vw - 2.5rem);
+    height: auto;
+  }
+}
